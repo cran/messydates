@@ -3,14 +3,15 @@ Title: A Flexible Class for Messy Dates
 Description: Contains a set of tools for constructing and coercing
   into and from the "mdate" class. 
   This date class implements ISO 8601-2:2019(E) and
-  allows regular dates to be annotated 
-  to express unspecified date components,
-  approximate or uncertain date components, 
-  date ranges, and sets of dates. 
+  allows regular dates and times to be annotated
+  to express unspecified date or time components,
+  approximate or uncertain components,
+  ranges, and sets of dates.
+  The package therefore retains, represents, and reasons about data and time imprecision, 
+  resolving to a single data/time only on demand.
   This is useful for describing and analysing temporal information,
-  whether historical or recent, where date precision may vary.
-Version: 0.5.4
-Date: 2025-06-02
+  whether historical or recent, where date or time precision may vary.
+Version: 1.0.0
 Authors@R: 
     c(person(given = "James",
              family = "Hollway",
@@ -30,11 +31,10 @@ Authors@R:
              role = "ctb"))
 License: MIT + file LICENSE
 Encoding: UTF-8
-RoxygenNote: 7.3.2
 LazyData: true
-Depends: R (>= 4.0)
-Imports: stringi, purrr, lubridate, dplyr
-Suggests: testthat (>= 3.0.0), rmarkdown
+Depends: R (>= 4.1)
+Imports: methods, lubridate, stringi
+Suggests: testthat (>= 3.0.0), rmarkdown, anytime, clock
 URL: https://globalgov.github.io/messydates/
 BugReports: https://github.com/globalgov/messydates/issues
 Config/Needs/build: roxygen2, devtools
@@ -43,8 +43,9 @@ Config/Needs/website: pkgdown
 Config/testthat/edition: 3
 Config/testthat/parallel: true
 Config/testthat/start-first: logical-operators
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2025-06-02 13:40:19 UTC; hollway
+Packaged: 2026-07-16 16:38:05 UTC; hollway
 Author: James Hollway [cre, aut, ctb] (IHEID, ORCID:
     <https://orcid.org/0000-0002-8361-9647>),
   Henrique Sposito [ctb] (IHEID, ORCID:
@@ -53,4 +54,4 @@ Author: James Hollway [cre, aut, ctb] (IHEID, ORCID:
   Nathan Werth [ctb]
 Maintainer: James Hollway <james.hollway@graduateinstitute.ch>
 Repository: CRAN
-Date/Publication: 2025-06-02 14:20:02 UTC
+Date/Publication: 2026-07-16 17:40:02 UTC
